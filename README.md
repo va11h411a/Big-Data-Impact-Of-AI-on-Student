@@ -4,6 +4,10 @@ Bagaimana perubahan IPK dan retensi keterampilan mahasiswa yang menggunakan AI u
 
 [Buka notebook di Google Colab](https://colab.research.google.com/github/va11h411a/Big-Data-Impact-Of-AI-on-Student/blob/main/Analisis_AI.ipynb) · [Lihat notebook di GitHub](Analisis_AI.ipynb) · [Unduh rancangan analisis](Rancangan_Analisis.docx)
 
+[Baca hasil eksekusi Colab dengan 14 grafik](Hasil_Analisis_AI.ipynb)
+
+Uji Colab dengan PySpark 4.1.1 pada dataset versi 1 mempertahankan seluruh 50.000 baris. Pemeriksaan tidak menemukan duplikat identik, nilai kosong, atau nilai di luar rentang yang diuji. Tahap ekspor Drive dijalankan terpisah dari analisis.
+
 ## Menjalankan analisis
 
 1. Buka notebook di Colab dengan runtime CPU baru. Jika ingin mengedit, simpan salinan ke Drive terlebih dahulu.
@@ -37,3 +41,4 @@ Spark memeriksa skema, distribusi, nilai kosong, duplikasi dan rentang nilai. Se
 Selisih berdasarkan nilai sebelum pembulatan mencapai 0,116 poin IPK dan 4,35 poin retensi. Tujuan penggunaan tidak menunjukkan seberapa berpengalaman seseorang. Perbandingan deskriptif ini tidak membuktikan bahwa cara menggunakan AI menyebabkan perbedaan hasil belajar.
 
 Dosen dapat menguji pertanyaan lanjutan melalui tugas pemrograman. Setelah mendapat bantuan AI, apakah mahasiswa dapat menjelaskan perbaikan kode dan mengerjakan soal sejenis secara mandiri?
+
